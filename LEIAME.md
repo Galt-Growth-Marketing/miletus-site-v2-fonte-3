@@ -10,7 +10,7 @@ Extraia o ZIP inteiro e abra `index.html` no navegador. A Supreme acompanha o si
 - `creditos.html` — créditos das imagens de banco. Algumas licenças exigem o crédito; há link no rodapé.
 
 ## Arquivos
-- `assets/style.css` e `assets/theme-p2.css` — base visual e tema da V2. Em telas largas, os fundos ocupam a largura disponível e o conteúdo central mantém o limite de 1.440 px definido em `--site-width`.
+- `assets/style.css` e `assets/theme-p2.css` — base visual e tema da V2. Até 1.720 px (`--frame-width`), os fundos ocupam a largura da tela e o conteúdo central mantém o limite de 1.440 px (`--site-width`). Acima disso, a página mantém o tamanho de 1.720 px e só as laterais escuras crescem: hero, banners, fotos e textos não ampliam em monitores wide e ultrawide.
 - `assets/main.js` — menu do celular, banners do hero, abas, galeria, formulário e animações.
 - `assets/img/` — fotos; `assets/hero/` — fotografias do banner da home; `assets/logos/` — logos dos clientes; `assets/fonts/` — fonte Supreme e seu arquivo de licença.
 - `galerias.py` — ordem, imagens e legendas das galerias de Obras.
